@@ -1,0 +1,2 @@
+Latin Modern, by B. Jackowski and J. M. Nowacki (GUST e-foundry).
+Distributed under the GUST Font License: https://www.gust.org.pl/projects/e-foundry/licenses
